@@ -1,22 +1,19 @@
 <h1 align="center">Olá, eu sou o Lorenzo Fabres 👋</h1>
 
 <p align="center">
-  Desenvolvedor em formação • 23 anos • Porto Alegre, RS 🇧🇷
+  Assistente de Dados na TKE Elevator • 23 anos • Porto Alegre, RS 🇧🇷
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Cursando **Ciência da Computação** (EaD) na **Cruzeiro do Sul**
-- 🛠️ **Técnico em Informática** completo pela **Faculdade QI**
-- 🚀 Foco em desenvolvimento web, automação e análise de dados
-- 🌐 Inglês nível **C1** e Espanhol nível **B2**
+Sou assistente de dados na área de Inovação da **TKE Elevator**, em Guaíba-RS, onde atuo com automação de processos e com a criação e atualização de dashboards de BI. Venho de uma trajetória em tecnologia que passou por suporte e infraestrutura de TI, e hoje direciono minha carreira para dados e desenvolvimento de software. Curso **Ciência da Computação** (EaD) na **Cruzeiro do Sul** e sou **Técnico em Informática** pela **Faculdade QI**. Trabalho com Python, Selenium, Power BI, Databricks e PySpark, e com tecnologias web como React, Node.js e Spring Boot nos estudos e projetos pessoais. Tenho inglês em nível **C1 (avançado)** e espanhol em nível **B2 (intermediário-avançado)**.
 
 ## 🧰 Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,php,python,selenium,java,spring,git&perline=7" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,php,python,selenium,java,spring,powerbi,git&perline=8" alt="Tecnologias" />
 </p>
 
 <div align="center">
@@ -25,6 +22,7 @@
 |:----:|:-----------:|
 | **Front-end** | HTML5, CSS3, JavaScript, TypeScript, React, Bootstrap, Tailwind CSS |
 | **Back-end** | Node.js, PHP, Java, Spring Boot, Python |
+| **Dados & BI** | Power BI, Databricks, PySpark, Python |
 | **Automação** | Selenium, Python |
 | **Versionamento** | Git |
 
@@ -32,10 +30,9 @@
 
 ## 📫 Contato
 
-  <a href="https://www.linkedin.com/in/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:fabres.lorenzo@outlook.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:fabres.lorenzo@outlook.com">
+  <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+</a>
