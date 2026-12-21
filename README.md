@@ -8,12 +8,12 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou assistente de dados na área de Inovação da **TKE Elevator**, em Guaíba-RS, onde atuo com automação de processos e com a criação e atualização de dashboards de BI. Venho de uma trajetória em tecnologia que passou por suporte e infraestrutura de TI, e hoje direciono minha carreira para dados e desenvolvimento de software. Curso **Ciência da Computação** (EaD) na **Cruzeiro do Sul** e sou **Técnico em Informática** pela **Faculdade QI**. Trabalho com Python, Selenium, Power BI, Databricks e PySpark, e com tecnologias web como React, Node.js e Spring Boot nos estudos e projetos pessoais. Tenho inglês em nível **C1 (avançado)** e espanhol em nível **B2 (intermediário-avançado)**.
+Sou assistente de dados na área de Inovação da **TKE Elevator**, em Guaíba-RS, onde atuo com automação de processos e com a criação e atualização de dashboards de BI. Venho de uma trajetória em tecnologia que passou por suporte e infraestrutura de TI, e hoje direciono minha carreira para dados e desenvolvimento de software. Curso **Ciência da Computação** (EaD) na **Cruzeiro do Sul** e sou **Técnico em Informática** pela **Faculdade QI**. Trabalho com Python, Selenium, Power BI, Databricks e PySpark, e com tecnologias web como React, Node.js e Spring Boot nos estudos e projetos pessoais. Também uso Figma e Canva para UI/UX. Tenho inglês em nível **C1 (avançado)** e espanhol em nível **B2 (intermediário-avançado)**.
 
 ## 🧰 Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,php,python,selenium,java,spring,powerbi,git&perline=8" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,php,python,selenium,java,spring,figma,git&perline=5" alt="Tecnologias" />
 </p>
 
 <div align="center">
@@ -23,6 +23,7 @@ Sou assistente de dados na área de Inovação da **TKE Elevator**, em Guaíba-R
 | **Front-end** | HTML5, CSS3, JavaScript, TypeScript, React, Bootstrap, Tailwind CSS |
 | **Back-end** | Node.js, PHP, Java, Spring Boot, Python |
 | **Dados & BI** | Power BI, Databricks, PySpark, Python |
+| **UI/UX** | Figma, Canva |
 | **Automação** | Selenium, Python |
 | **Versionamento** | Git |
 
