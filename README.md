@@ -23,8 +23,8 @@ Sou assistente de dados na área de Inovação da **TKE Elevator**, em Guaíba-R
 | **Front-end** | HTML5, CSS3, JavaScript, TypeScript, React, Bootstrap, Tailwind CSS |
 | **Back-end** | Node.js, PHP, Java, Spring Boot, Python |
 | **Dados & BI** | Power BI, PySpark, Pandas, NumPy |
-| **UI/UX** | Figma, Canva |
 | **RPA & Automação** | RPA (SAP), PyAutoGUI, Selenium |
+| **UI/UX** | Figma, Canva |
 | **Versionamento** | Git |
 
 </div>
