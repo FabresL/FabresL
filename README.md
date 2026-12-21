@@ -19,12 +19,16 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,php,python,selenium,java,spring,git&perline=7" alt="Tecnologias" />
 </p>
 
+<div align="center">
+
 | Área | Tecnologias |
-|------|-------------|
+|:----:|:-----------:|
 | **Front-end** | HTML5, CSS3, JavaScript, TypeScript, React, Bootstrap, Tailwind CSS |
 | **Back-end** | Node.js, PHP, Java, Spring Boot, Python |
 | **Automação** | Selenium, Python |
 | **Versionamento** | Git |
+
+</div>
 
 ## 📫 Contato
 
