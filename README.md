@@ -4,6 +4,10 @@
   Assistente de Dados na TKE Elevator • 23 anos • Porto Alegre, RS 🇧🇷
 </p>
 
+<p align="center">
+  🇧🇷 Português • <a href="README.en.md">🇺🇸 English</a>
+</p>
+
 ---
 
 ## 👨‍💻 Sobre mim
@@ -31,7 +35,7 @@ Sou assistente de dados na área de Inovação da **TKE Elevator**, em Guaíba-R
 
 ## 📫 Contato
 
-<a href="https://www.linkedin.com/in/">
+<a href="https://www.linkedin.com/in/fabreslorenzo">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:fabres.lorenzo@outlook.com">
